@@ -1,0 +1,30 @@
+Welcome to the POC wiki!
+JAVA线程间通信的几种方式.
+“编写两个线程，一个线程打印1~25，另一个线程打印字母A~Z，打印顺序为12A34B56C……5152Z，要求使用线程间的通信。”
+
+java函数不支持参数默认值
+领域驱动设计(DDD:Domain-Driven Design)
+
+
+JavaScript 中的Json与Map互转以及Map对象的取值方式
+
+Json格式(Json字符串) ： var json='{"name": "lily","age":"15"}'
+Map格式(Map对象)： var map={name: "lily", age:"15"}
+
+ 
+
+Map取值：
+方式1: var name=map["name"];
+方式2: var name=map.name;
+
+ 
+
+两者互转(字符串与对象的互转):
+var json2map=JSON.parse(json);
+var map2json=JSON.stringify(map);
+---------------------
+
+
+jsonMsg.toString().getBytes("UTF-8").length
+
+JavaScript 弹出框:警告(alert)、确认(confirm)以及提问(prompt)
